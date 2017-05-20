@@ -29,4 +29,5 @@ We can't change the past...
 - https://pinterest.com/daynightclock/
 - https://github.com/daynightclock/
   - https://github.com/daynightclock/daynightclock.com
+  - https://github.com/daynightclock/daynightclock.com/wiki
 - https://www.youtube.com/channel/UCQBpuwidD7_MlyFwPXmRYhQ
