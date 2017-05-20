@@ -1,3 +1,5 @@
+Countdown clock showing how much time until the next 6 am/pm
+
 # Social Media Pages
 
 - https://twitter.com/daynightclock
