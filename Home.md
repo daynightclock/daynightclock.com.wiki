@@ -3,11 +3,14 @@ Countdown clock showing how much time until the next 6 am/pm
 # Copy
 
 Title: Day Night Clock
+
 One Liner: Countdown clock showing how much time until the next 6 am/pm
+
 URL: http://daynightclock.com
+
 Display Picture: http://daynightclock.com/display-picture.jpg
 
-Why:
+# Why
 
 "Teach us to number our days, that we may gain a heart of wisdom." (Psalm 90)
 
