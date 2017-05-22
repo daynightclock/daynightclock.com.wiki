@@ -3,7 +3,7 @@
 
 Title: Day Night Clock
 
-One Liner: Countdown clock showing how much time until the next 6 am/pm
+One Liner: Clock which counts down showing the time left until the next 6 am/pm
 
 [[About Day Night Clock]]
 
