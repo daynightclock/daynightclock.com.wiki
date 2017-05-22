@@ -4,10 +4,15 @@ Clock which counts down showing the time left until the next 6 am/pm. Written as
 
 Examples:
 
-- "11:00 ts Monday" is "7:00 am Monday"
-- "3:00 ts Tuesday" is "3:00 pm Tuesday"
-- "5:30 tr Wednesday" is "12:30 am Wednesday"
-- "8:00 tr Thursday" is "10:00 pm Wednesday" (8tr is counted as the next day because the next 6am is part of Thursday)
+| Day Night Clock | Regular Clock |
+|-----------------|---------------|
+| 11:00 ts Monday | 7:00 am Monday |
+| 3:00 ts Tuesday | 3:00 pm Tuesday |
+| 5:30 tr Wednesday | 12:30 am Wednesday |
+| 8:00 tr Thursday | 10:00 pm Wednesday |
+
+Note that `8:00 tr` is counted as the next day (Thursday) because the next `6 am` from `10 pm Wednesday`
+lands on a Thursday
 
 # Why
 
