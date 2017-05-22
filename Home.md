@@ -1,14 +1,13 @@
-Countdown clock showing how much time until the next 6 am/pm
+# Definition
 
-# Copy
+Clock which counts down showing the time left until the next 6 am/pm. Written as the number or hours and minutes to set (6pm) or the number of hours and minutes to rise (6am)
 
-Title: Day Night Clock
+Examples:
 
-One Liner: Countdown clock showing how much time until the next 6 am/pm
-
-URL: http://daynightclock.com
-
-Display Picture: http://daynightclock.com/display-picture.jpg
+- "11:00 ts Monday" is "7:00 am Monday"
+- "3:00 ts Tuesday" is "3:00 pm Tuesday"
+- "5:30 tr Wednesday" is "12:30 am Wednesday"
+- "8:00 tr Thursday" is "10:00 pm Wednesday" (8tr is counted as the next day because the next 6am is part of Thursday)
 
 # Why
 
@@ -29,30 +28,26 @@ and even give us some anxiety when we realise we attempt to do too many things i
 is not bad, because such realisation will help us make better decisions and to plan what we value giving
 space to important things.
 
-The clock values rest. 
+Not only can the clock help us to be more focused - but it also has a more healthy approach to rest. The clock naturally divides the day into an active focused "day" and a calmed down "night" - this gives value and the needed space for rest too.
+
+# Day Light Savings
+
+Handling day light savings will is to be consistent with the definition of the clock above. This means
+that the clock actually handles day light savings in a more consistent manner.
+
+When day light savings starts and we loose an hour the clock will count down from 11 hours instead of 12 hours starting at 6pm the previous day. When day light savings finishes we gain an hour and the clock will start counting down from 13 hours from 6pm the previous day.
+
+# Copy
+
+Title: Day Night Clock
+
+One Liner: Countdown clock showing how much time until the next 6 am/pm
+
+URL: http://daynightclock.com
+
+Display Picture: http://daynightclock.com/display-picture.jpg
 
 
-
-An initial response to this clock might be "isn't this clock anxiety producing?"
-
-...
-
-
-, but we ought to give "8 ts" as the more important measurement since it has greater utility to us for making decisions about the rest of the day.
-
-
-Compared with ordinary clocks the presentation of the "current time" is more useful
-
-
-In order to do this the Day Night Clock displays time counting down to the next 6 am or pm moment (in ordinary clock time).
-
-
-Our life and our days are short. The Day Night Clock was created with the above verse in mind. Particularly, 
-so we can rejoice and be thankful for the time God gives us and be careful not to squander our time on meaningless things.
-
-Rest is important...
-
-We can't change the past...
 
 # Social Media Pages
 
