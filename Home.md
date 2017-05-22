@@ -23,6 +23,18 @@ To give an example, let's say the current time is "10 am". On the Day Night Cloc
 - It's aligned to common daily patterns. "End of the day" and "End of night" are a far more substantial events in our every day lives rather then mid-night (for which most of us are asleep for) and mid-day.
 - It's more natural. "End of day" and "end of night" are more natural divisions in the day being in the same region of the day associated with the rising and setting of the sun.
 
+There are numerous potential benefits that can be gained from such a clock.  For example, the clock doesn't
+give you more time, rather, there is a realisation about how little time we have. This may shock us initially
+and even give us some anxiety when we realise we attempt to do too many things in a day - that kind of shock
+is not bad, because such realisation will help us make better decisions and to plan what we value giving
+space to important things.
+
+The clock values rest. 
+
+
+
+An initial response to this clock might be "isn't this clock anxiety producing?"
+
 ...
 
 
