@@ -1,6 +1,6 @@
 # Definition
 
-The Day Night Clock displays the amount of time left of the day until 6 pm (sunset), the clock then resets to display the amount of time left of the night until 6 am (sunrise).
+The Day Night Clock displays the amount of time left of the **day** until 6 pm (sunset), the clock then resets to display the amount of time left of the **night** until 6 am (sunrise).
 
 To represent daytime the clock displays "to set" or "ts" after time in a similar way to how "am" and "pm" are used. For example "7 am" on a regular clock would be "11 ts" on the Day Night Clock - meaning you've got 11 hours left of your day. 
 
