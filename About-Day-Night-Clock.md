@@ -1,18 +1,10 @@
 # Definition
 
-Clock which counts down showing the time left until the next 6 am/pm. Written as the number or hours and minutes "to set" (6pm) or the number of hours and minutes "to rise" (6am)
+The Day and Night Clock displays the amount of time left until 6 pm (sunset). The clock then resets to display the amount of time left until 6 am (sunrise).
 
-Examples:
+To represent daytime the clock displays "to set" or "ts" after time in a similar way to how "am" and "pm" are used. For example "7 am" on a regular clock would be "11 ts" on the Day Night Clock - meaning you've got 11 hours left of your day. 
 
-| Day Night Clock | Regular Clock |
-|-----------------|---------------|
-| 11:00 ts Monday | 7:00 am Monday |
-| 3:00 ts Tuesday | 3:00 pm Tuesday |
-| 5:30 tr Wednesday | 12:30 am Wednesday |
-| 8:00 tr Thursday | 10:00 pm Wednesday |
-
-Note that `8:00 tr` is counted as the next day (Thursday) because the next `6 am` from `10 pm Wednesday`
-lands on a Thursday
+Nighttime is signified by "to rise" or "tr". For example "10 pm" would be "8 tr" on the Day Night Clock - time to get good night sleep.
 
 # Why
 
