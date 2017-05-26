@@ -24,7 +24,7 @@ a fixed moment in the day. "10 am" is measuring the time from midnight and "8 ts
 the time until the end of the day (6pm). However, there are a number of reasons why "8 ts"
 is a more important measurement:
 
-- It's optimistic. `8 ts` is measuring time we have, rather than time we have already spent.
+- It's optimistic. "8 ts" is measuring time we have, rather than time we have already spent.
 - It's aligned to common daily patterns. "End of the day" and "End of night" are a far more
 substantial events in our everyday lives rather than midnight (for which most of us are asleep for) and mid-day.
 - It's more natural. "End of day" and "end of night" are more natural divisions in the day being
